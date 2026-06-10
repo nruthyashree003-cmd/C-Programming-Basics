@@ -1,0 +1,19 @@
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+int n,sum=0,i,t=0;
+clrscr();
+printf("enter the range \n");
+scanf("%d",&n);
+t=t+1;
+for(i=1;i<=n;i++)
+{
+t=t+3;
+sum=sum+i;
+t=t+2;
+}
+printf("sum  is %d",sum);
+printf("\n total time is %d",t);
+getch();
+}
