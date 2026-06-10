@@ -1,0 +1,14 @@
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+int i,n,arr[10];
+printf("enter size of array");
+scanf("%d",&n);
+printf("enter elements of array");
+for(i=1;i<=n;i++)
+scanf("%d",&arr[i]);
+printf("array is %d",&arr[i]);
+for(i=1;i<=n;i++)
+getch();
+}
